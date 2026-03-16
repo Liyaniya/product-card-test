@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+    padding: 20px;
+}
+
+.product-card {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 16px;
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.product-card__image-wrapper {
+    margin: 0;
+}
+
+.product-card__image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-card__content {
+    padding: 0 24px 24px;
+}
+
+.product-card__title {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+    color: #2c3e50;
+}
+
+.product-card__price {
+    font-size: 1.5rem;
+    color: #e74c3c;
+    margin-bottom: 16px;
+    font-weight: bold;
+}
+
+.product-card__description {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.product-card__specs {
+    list-style: none;
+    margin-bottom: 24px;
+}
+
+.product-card__specs li {
+    margin-bottom: 8px;
+    color: #666;
+}
+
+.product-card__actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.product-card__btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.product-card__btn--primary {
+    background: #3498db;
+    color: white;
+    flex: 1;
+    min-width: 120px;
+}
+
+.product-card__btn--primary:hover {
+    background: #2980b9;
+}
+.product-card__btn--icon {
+    background: #f8f9fa;
+    color: #ff63ac;
+    width: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-card__btn--icon:hover {
+    background: #e9ecef;
+}
+
+@media (min-width: 768px) {
+    .product-card {
+        flex-direction: row;
+    }
+
+    .product-card__image-wrapper {
+        width: 300px;
+        height: 300px;
+        flex-shrink: 0;
+    }
+
+    .product-card__image {
+        height: 100%;
+        width: 100%;
+    }
+
+    .product-card__content {
+        padding: 24px;
+        flex: 1;
+    }
+}
